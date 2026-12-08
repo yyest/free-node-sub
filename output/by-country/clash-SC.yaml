@@ -6,14 +6,33 @@ log-level: info
 proxies:
 - name: 🇸🇨 SC 01 - xiaohe
   type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  server: 154.211.8.227
+  port: 2087
+  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 45.145.56.78
+  servername: proxy-34l.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: proxy-34l.pages.dev
 - name: 🇸🇨 SC 02 - xiaohe
+  type: vless
+  server: 196.196.5.28
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇨 SC 03 - xiaohe
   type: vless
   server: 45.145.56.45
   port: 443
@@ -22,7 +41,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 45.145.56.78
-- name: 🇸🇨 SC 03 - xiaohe
+- name: 🇸🇨 SC 04 - xiaohe
   type: vless
   server: 154.218.15.250
   port: 2083
@@ -36,38 +55,20 @@ proxies:
     path: /
     headers:
       Host: proxy-1cu.pages.dev
-- name: 🇸🇨 SC 04 - xiaohe
-  type: vless
-  server: 154.211.8.227
-  port: 2087
-  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxy-34l.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxy-34l.pages.dev
 - name: 🇸🇨 SC 05 - xiaohe
   type: vless
-  server: 45.145.56.45
+  server: 94.183.190.163
   port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 45.145.56.78
-- name: 🇸🇨 SC 06 - xiaohe
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -78,7 +79,6 @@ proxy-groups:
   - 🇸🇨 SC 03 - xiaohe
   - 🇸🇨 SC 04 - xiaohe
   - 🇸🇨 SC 05 - xiaohe
-  - 🇸🇨 SC 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -89,6 +89,5 @@ proxy-groups:
   - 🇸🇨 SC 03 - xiaohe
   - 🇸🇨 SC 04 - xiaohe
   - 🇸🇨 SC 05 - xiaohe
-  - 🇸🇨 SC 06 - xiaohe
 rules:
 - MATCH,PROXIES
